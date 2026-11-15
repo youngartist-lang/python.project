@@ -31,6 +31,3 @@ for i in range(1, 10):
     count_5 += 1
 
 print("5 цикл завершенно, кількість ітерацій:", count_5)
-
-for i in range(10):
-    print()

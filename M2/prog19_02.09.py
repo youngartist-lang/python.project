@@ -15,5 +15,5 @@ inventory[-2] = inventory[-2] - 20
 inventory[-1] -= 40
 print(inventory)
 inventory[2], inventory[3] = inventory[3], inventory[2]
-lucky = random.randint(0, len(inventory - 1))
+lucky = random.randint(0, len(inventory) - 1)
 print(f"Випадковій елемент списку: {lucky}")
