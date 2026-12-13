@@ -12,7 +12,7 @@ while True:
         break
     else:
         print("Ви ввели не число або кратне 33.")
-shift = 3
+# shift = 14
 secret = ""
 
 for letter in message:
